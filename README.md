@@ -1,5 +1,6 @@
 # .github
 
-markdown# UP-ADI Intelligent Edge Laboratory
+UP-ADI Intelligent Edge Laboratory
 
-Research lab focused on edge AI, embedded systems
+Research lab focused on embedded systems and edge AI
+
